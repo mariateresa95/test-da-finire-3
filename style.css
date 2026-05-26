@@ -41,5 +41,19 @@ ins {
 h2 {
   border-bottom: 1px solid #cef5f4;
   margin-top: 80px;
-  padding-bottom: 10px;
+  padding-bottom: 18px;
+  font-size: 28px;
+}
+li {
+  padding-block: 8px;
+  font-size: 14px;
+}
+strong {
+  font-size: 16px;
+}
+.metodo {
+  margin-top: 30px;
+}
+.fine {
+  margin-left: 40px;
 }
